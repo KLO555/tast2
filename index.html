@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Viktor — Creative Portfolio</title>
+<meta name="description" content="Viktor — bold brands and modern websites with purpose." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+
+<main class="hero">
+  <div class="video-bg" id="videoBg">
+    <video id="video-0" src="video-1.mp4" autoplay muted loop playsinline class="active"></video>
+    <video id="video-1" src="video-2.mp4" autoplay muted loop playsinline></video>
+    <div class="video-overlay"></div>
+  </div>
+
+  <header class="navbar">
+    <nav class="nav-inner" aria-label="Primary">
+      <ul class="nav-links" role="list">
+        <li><a href="https://www.youtube.com/" class="nav-link-underline"><span class="nav-index">01 /</span><span class="nav-label">youtube</span></a></li>
+        <li><a href="#" class="nav-link-underline"><span class="nav-index">02 /</span><span class="nav-label">Services</span></a></li>
+        <li><a href="#" class="nav-link-underline"><span class="nav-index">03 /</span><span class="nav-label">About</span></a></li>
+        <li><a href="#" class="nav-link-underline"><span class="nav-index">04 /</span><span class="nav-label">Contact</span></a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="mailto:tnty281@gmail.com" class="nav-link-underline nav-email">tnty281@gmail.com</a>
+        <span class="nav-clock" id="clock" role="status" aria-label="Current time"> 00:00:00</span>
+      </div>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobilePanel">
+        <span id="navToggleLabel">Menu</span>
+        <svg id="iconMenu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        <svg id="iconClose" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="display:none"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
+      </button>
+    </nav>
+
+    <div class="mobile-panel" id="mobilePanel">
+      <div>
+        <ul class="mobile-links" role="list" aria-label="Mobile navigation">
+          <li><a href="https://www.youtube.com/"><span>01 /</span>Works</a></li>
+          <li><a href="#"><span>02 /</span>Services</a></li>
+          <li><a href="#"><span>03 /</span>About</a></li>
+          <li><a href="#"><span>04 /</span>Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <div class="hero-content">
+    <section class="switcher-row" aria-label="Video selector and sound control">
+      <div class="switcher-buttons">
+        <button type="button" class="role-link active" data-index="0">01 / เพลง 1</button>
+        <button type="button" class="role-link" data-index="1">02 / เพลง 2</button>
+      </div>
+
+      <button type="button" class="sound-toggle" id="soundToggle" aria-pressed="false" aria-label="เปิดเสียง">
+        <svg id="iconMuted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="4 9 8 9 12 5 12 19 8 15 4 15 4 9"/><line x1="16" y1="9" x2="22" y2="15"/><line x1="22" y1="9" x2="16" y2="15"/></svg>
+        <svg id="iconUnmuted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="display:none"><polygon points="4 9 8 9 12 5 12 19 8 15 4 15 4 9"/><path d="M16 8a5 5 0 0 1 0 8"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+        <span id="soundLabel">เปิดเสียง</span>
+      </button>
+    </section>
+
+    <section class="bottom-row" aria-label="Introduction">
+      <div class="name-col">
+        <h1 class="name" id="heroName">Viktor<span class="dot-accent" id="nameDot">.</span></h1>
+      </div>
+      <div class="cta-col">
+        <p id="heroPara">ฉันก็แค่อยากให้แนะนำเพลงให้ฟัง หวังว่าจะชอบกันน่ะ</p>
+        <a href="#contact" class="cta-btn" id="heroCta">start a project</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="app.js"></script>
+
+</body>
+</html>
